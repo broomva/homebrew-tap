@@ -1,6 +1,6 @@
 cask "sotto" do
-  version "0.1.0"
-  sha256 "4ec7edbeeff090358d45abec746c70ae66573121230c90cfc33ceeb5fdb5d689"
+  version "0.2.0"
+  sha256 "153d93474f1856046568d458c6b34e7edebeba3693c1ad4e5c3f46670a2b824d"
 
   url "https://github.com/broomva/sotto/releases/download/v#{version}/Sotto-#{version}-arm64.zip"
   name "Sotto"
